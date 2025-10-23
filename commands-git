@@ -1,0 +1,5 @@
+
+git clone <url_du_repository>
+git add .
+git commit -m "Message du commit"
+git push origin main
