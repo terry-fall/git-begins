@@ -4,3 +4,5 @@ git add .
 git commit -m "Message du commit"
 git push origin main
 git pull origin main
+git branch [nom]
+git checkout [nom] or git switch [nom]
